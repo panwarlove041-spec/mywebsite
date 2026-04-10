@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Homemade Achar</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #fff8e1;
+}
+
+header {
+  background: #ff5722;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+nav {
+  background: #e64a19;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  padding: 40px;
+  text-align: center;
+  background: #ffe0b2;
+}
+
+.products {
+  padding: 20px;
+  text-align: center;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px;
+  display: inline-block;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+button {
+  background: green;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  background: #ff5722;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Homemade Pickle (Achar)</h1>
+  <p>Pure & Traditional Taste</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#products">Products</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <h2>Fresh Homemade Achar Available</h2>
+  <p>Mango, Lemon, Green Chilli, Red Chilli, Keri Gunda, Mix</p>
+</section>
+
+<section class="products" id="products">
+
+  <h2>Our Products</h2>
+
+  <div class="card">
+    <h3>Normal Pickle</h3>
+    <p>2 KG - ₹350</p>
+    <p>1 KG - ₹200</p>
+    <p>500 GM - ₹110</p>
+    <button onclick="order()">Order Now</button>
+  </div>
+
+  <div class="card">
+    <h3>Sangri Pachkutta / Ker</h3>
+    <p>2 KG - ₹650</p>
+    <p>1 KG - ₹350</p>
+    <p>500 GM - ₹240</p>
+    <button onclick="order()">Order Now</button>
+  </div>
+
+  <div class="card">
+    <h3>Aathana Mirchi</h3>
+    <p>400 GM - ₹80</p>
+    <button onclick="order()">Order Now</button>
+  </div>
+
+  <div class="card">
+    <h3>Leshun Chatni</h3>
+    <p>500 GM - ₹200</p>
+    <button onclick="order()">Order Now</button>
+  </div>
+
+</section>
+
+<section id="contact" class="hero">
+  <h2>Contact Us</h2>
+  <p>Home Delivery Available</p>
+  <p>Instagram: @rakhirecipebook</p>
+</section>
+
+<footer>
+  <p>© 2026 Homemade Achar Business</p>
+</footer>
+
+<script>
+function order() {
+  window.open("https://wa.me/91 9252769659", "_blank");
+}
+</script>
+
+</body>
+</html>
